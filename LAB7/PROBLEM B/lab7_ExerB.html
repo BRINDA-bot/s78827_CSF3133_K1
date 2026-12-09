@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <!-- Font Awesome CDN for Coach Social Media Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- External CSS File -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+    <!-- 2. FIXED VERTICAL SIDE NAVIGATION -->
+    <nav class="side-nav" aria-label="Main Navigation">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main Page Content Wrapper (offset so side navigation does not cover content) -->
+    <main class="main-content">
+
+        <!-- 1. TRANSPARENT IMAGE TEXT (HERO BANNER) -->
+        <header class="banner">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/079/050/128/small/diverse-athletes-performing-intense-battle-rope-workout-in-a-group-fitness-gym-class-photo.jpg" alt="KampusFit athletes training together">
+            <div class="banner-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Train Strong, Stay Active, Thrive Together on Campus</p>
+            </div>
+        </header>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="card-section">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit is the official student fitness and wellness community dedicated to helping university students build strength, endurance, and healthy daily routines. Whether you are a beginner or a competitive athlete, we offer weekly group workouts, outdoor conditioning, and personalized coaching.
+            </p>
+        </section>
+
+        <!-- 3. COACH PROFILE CARD SECTION -->
+        <section id="coach" class="card-section">
+            <h2>Meet Your Head Coach</h2>
+            <div class="profile-card">
+                <img src="https://media.istockphoto.com/id/1685219126/photo/a-happy-beautiful-sportswoman-looking-at-camera-after-doing-her-daily-workout-in-the-gym.jpg?s=612x612&w=0&k=20&c=RLFZioMvbPDHgILtpeZRpdPzL759rHscCqOMgFerPNE=" alt="Coach Hannah Lim" class="profile-image">
+                <h3 class="coach-name">Coach Hannah Lim</h3>
+                <p class="coach-title">Certified Strength & Conditioning Coach</p>
+                <p class="coach-desc">
+                    5+ years of experience coaching university athletes in HIIT, functional strength, and endurance running.
+                </p>
+                <div class="social-links">
+                    <a href="#join" aria-label="Website"><i class="fa fa-globe"></i></a>
+                    <a href="#join" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+                    <a href="#join" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
+                </div>
+                <a href="#join" class="contact-btn">Contact</a>
+            </div>
+        </section>
+
+        <!-- 4 & 5. JOIN SECTION: PROGRESS BAR + FORM ON IMAGE -->
+        <section id="join" class="card-section">
+            <h2>Join KampusFit Today</h2>
+
+            <!-- 5. Dynamic Form Completion Progress Bar -->
+            <div class="progress-wrapper">
+                <div class="progress-container">
+                    <div class="progress-bar" id="form-progress">0%</div>
+                </div>
+                <p id="progress-status" class="progress-status">Complete all 4 fields below to unlock submission.</p>
+            </div>
+
+            <!-- 4. Sign-Up Form Placed Over Background Image -->
+            <div class="form-image-container">
+                <img src="https://media.istockphoto.com/id/2175806678/photo/modern-gym-interior-with-sport-and-fitness-equipment-on-black-wall-background-3d-rendering.jpg?s=612x612&w=0&k=20&c=y9WlhcUQHA1w7B_9tf5SZH-D07pnks28agNh35dbD9E=" alt="Modern gym studio background">
+                <div class="form-box">
+                    <h3>Member Registration</h3>
+                    <form id="membership-form" action="#" method="post">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" class="track-field" placeholder="Enter your full name" required>
+
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" class="track-field" placeholder="Enter your student email" required>
+
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="track-field" placeholder="e.g. 012-3456789" required>
+
+                        <label for="activity">Preferred Activity</label>
+                        <select id="activity" name="activity" class="track-field" required>
+                            <option value="">-- Select an Activity --</option>
+                            <option value="hiit">HIIT & Functional Circuit</option>
+                            <option value="running">Campus Endurance Running</option>
+                            <option value="strength">Strength & Conditioning</option>
+                            <option value="yoga">Mobility & Recovery Yoga</option>
+                        </select>
+
+                        <button type="submit" class="submit-btn">Join Club</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- External JavaScript File -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>

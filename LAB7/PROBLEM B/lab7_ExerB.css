@@ -1,0 +1,330 @@
+/* ==========================================
+   GENERAL PAGE & SMOOTH SCROLLING
+   ========================================== */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+    color: #222;
+}
+
+/* ==========================================
+   2. FIXED VERTICAL SIDE NAVIGATION
+   ========================================== */
+.side-nav {
+    position: fixed;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 150px;
+    background-color: #1e293b;
+    padding: 12px;
+    border-radius: 0 8px 8px 0;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.25);
+    z-index: 1000;
+}
+
+.side-nav a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 10px;
+    margin-bottom: 10px;
+    background-color: #334155;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.side-nav a:last-child {
+    margin-bottom: 0;
+}
+
+.side-nav a:hover {
+    background-color: #f97316;
+    color: #ffffff;
+    transform: translateX(4px);
+}
+
+/* Offset main content so fixed navigation never covers page content */
+.main-content {
+    margin-left: 180px;
+    padding: 20px;
+}
+
+/* ==========================================
+   1. TRANSPARENT IMAGE TEXT (BANNER)
+   ========================================== */
+.banner {
+    position: relative;
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.banner img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    padding: 20px 32px;
+    border-radius: 8px;
+    text-align: center;
+    width: 75%;
+}
+
+.banner-overlay h1 {
+    margin: 0 0 8px;
+    font-size: 32px;
+}
+
+.banner-overlay p {
+    margin: 0;
+    font-size: 16px;
+}
+
+/* ==========================================
+   CONTENT SECTIONS
+   ========================================== */
+.card-section {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.card-section h2 {
+    margin-top: 0;
+    color: #1e293b;
+}
+
+.card-section p {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   3. COACH PROFILE CARD
+   ========================================== */
+.profile-card {
+    width: 300px;
+    margin: 20px auto 0;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+.profile-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #f97316;
+}
+
+.coach-name {
+    margin: 14px 0 4px;
+    font-size: 20px;
+    color: #0f172a;
+}
+
+.coach-title {
+    margin: 0 0 10px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #f97316;
+}
+
+.coach-desc {
+    font-size: 14px;
+    color: #475569;
+    margin-bottom: 16px;
+}
+
+.social-links {
+    margin: 14px 0;
+}
+
+.social-links a {
+    color: #334155;
+    font-size: 20px;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #f97316;
+}
+
+.contact-btn {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 10px 24px;
+    background-color: #1e293b;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.contact-btn:hover {
+    background-color: #f97316;
+}
+
+/* ==========================================
+   5. PROGRESS BAR STYLING
+   ========================================== */
+.progress-wrapper {
+    max-width: 600px;
+    margin: 0 auto 20px;
+}
+
+.progress-container {
+    width: 100%;
+    height: 28px;
+    background-color: #e2e8f0;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #16a34a;
+    color: #ffffff;
+    font-weight: bold;
+    line-height: 28px;
+    text-align: center;
+    transition: width 0.3s ease;
+}
+
+.progress-status {
+    margin-top: 8px;
+    font-weight: bold;
+    color: #16a34a;
+}
+
+/* ==========================================
+   4. FORM ON IMAGE & RESPONSIVE MEDIA QUERY
+   ========================================== */
+.form-image-container {
+    position: relative;
+    width: 100%;
+    min-height: 520px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.form-image-container img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.form-box {
+    position: relative;
+    z-index: 2;
+    width: 340px;
+    margin: 35px auto;
+    background-color: rgba(255, 255, 255, 0.94);
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    text-align: left;
+}
+
+.form-box h3 {
+    margin-top: 0;
+    text-align: center;
+    color: #1e293b;
+}
+
+.form-box label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.form-box input,
+.form-box select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #f97316;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #ea580c;
+}
+
+/* Media query for screens narrower than 768px */
+@media (max-width: 768px) {
+    .side-nav {
+        position: static;
+        transform: none;
+        width: auto;
+        border-radius: 0;
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .side-nav a {
+        margin-bottom: 0;
+        flex: 1;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 12px;
+    }
+
+    .form-box {
+        width: 85%;
+        padding: 18px;
+    }
+}
