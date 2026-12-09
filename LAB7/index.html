@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brinda Zane | Personal Portfolio</title>
+    <!-- Font Awesome CDN for Profile Card Social Media Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- 3. SIDE NAVIGATION BUTTONS (Section 7.3) -->
+    <div class="side-nav">
+        <a href="#home">Home</a>
+        <a href="#about">Profile</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#skills">Progress</a>
+        <a href="#faq">FAQ</a>
+        <a href="#login">Portal</a>
+    </div>
+
+    <!-- Main Page Content Wrapper -->
+    <div class="main-content">
+
+        <!-- 1. TRANSPARENT IMAGE TEXT (Section 7.1) -->
+        <section id="home" class="hero-section">
+            <div class="image-container">
+                <img src="https://media.istockphoto.com/id/106405766/photo/beach-and-tropical-sea.jpg?s=612x612&w=0&k=20&c=jMrOdQdw-GPoxI6EOaaGUqd75loqdYEL8JpXrIlUejo=" alt="Coastal Horizon">
+                <div class="overlay-text">
+                    <h1>Welcome to My Digital Space</h1>
+                    <p>Computer Science (Maritime Informatics) & Creative Technology</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PROFILE CARD (Section 7.5) -->
+        <section id="about" class="card-section">
+            <div class="profile-card">
+                <div class="card-header">
+                    <h2>Student Profile Card</h2>
+                </div>
+                <img src="https://img.magnific.com/premium-vector/smiling-female-student-portrait-university_1316704-57514.jpg?semt=ais_hybrid&w=740&q=80" alt="Brinda Zane" class="profile-image">
+                <h3 class="profile-name">Brinda Zane Stephen Raj</h3>
+                <p class="profile-title">B.Comp.Sc (Maritime Informatics) Student</p>
+                <p class="profile-education">Universiti Malaysia Terengganu (UMT)</p>
+                <div class="social-links">
+                    <a href="#home" class="social-icon" title="Website"><i class="fa fa-globe"></i></a>
+                    <a href="#home" class="social-icon" title="LinkedIn"><i class="fa fa-linkedin"></i></a>
+                    <a href="#home" class="social-icon" title="GitHub"><i class="fa fa-github"></i></a>
+                    <a href="#home" class="social-icon" title="Instagram"><i class="fa fa-instagram"></i></a>
+                </div>
+                <a href="#login"><button class="contact-btn">Contact Me</button></a>
+            </div>
+        </section>
+
+        <!-- 4. AUTOMATIC SLIDESHOW (Section 7.4) -->
+        <section id="gallery" class="section-box">
+            <h2>Campus & Creative Highlights</h2>
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="https://images.pexels.com/photos/34803990/pexels-photo-34803990.jpeg?cs=srgb&dl=pexels-dkomov-34803990.jpg&fm=jpg" alt="Web Development Project">
+                </div>
+                <div class="slide fade">
+                    <img src="https://www.stantec.com/content/dam/stantec/images/projects/0132/kettering-university-learning-commons-208792.jpg" alt="University Campus Life">
+                </div>
+                <div class="slide fade">
+                    <img src="https://images.pexels.com/photos/30234387/pexels-photo-30234387.jpeg?cs=srgb&dl=pexels-han-798356342-30234387.jpg&fm=jpg" alt="Creative Media & Design">
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. PROGRESS BAR (Section 7.6) -->
+        <section id="skills" class="section-box">
+            <h2>Degree & Lab Completion Tracker</h2>
+            <p>Click the button below to simulate semester module completion:</p>
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar">0%</div>
+            </div>
+            <button id="increase-progress" class="action-btn">Increase Progress (+10%)</button>
+            <button id="reset-progress" class="reset-btn">Reset</button>
+        </section>
+
+        <!-- 7. COLLAPSIBLE SECTION (Section 7.7) -->
+        <section id="faq" class="section-box">
+            <h2>Frequently Asked Questions (FAQ)</h2>
+            
+            <button class="collapsible">What programming languages do you work with?</button>
+            <div class="content">
+                <p>I work with HTML, CSS, JavaScript, Java, SQL, and Python for web development, database systems, and software design.</p>
+            </div>
+
+            <button class="collapsible">What co-curricular activities are you involved in?</button>
+            <div class="content">
+                <p>I am active in university tech clubs (KELAB COMTECH), event emceeing, classical/jazz vocals, Taekwondo, and Kabaddi.</p>
+            </div>
+        </section>
+
+        <!-- 2. FORM ON IMAGE (Section 7.2) -->
+        <section id="login" class="form-section">
+            <div class="form-bg-container">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/017/643/983/small_2x/abstract-screen-technology-has-a-numeric-keypad-and-security-system-with-fingerprint-scanning-for-login-into-the-system-on-a-blue-gradient-background-vector.jpg" alt="Workspace Background">
+                <div class="form-container">
+                    <h2>Member / Client Login</h2>
+                    <form action="#" method="post">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter Email" required>
+                        
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter Password" required>
+                        
+                        <button type="submit">Sign In</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
