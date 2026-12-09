@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!--
+    IDENTIFIED ERRORS IN ORIGINAL GIVEN CODE (lab7_ExerA.html):
+    Error 1 (Line 8): .banner had "position: static;" instead of "position: relative;", causing the absolute-positioned .banner-text to position relative to the page instead of the banner container.
+    Error 2 (Line 12): .banner-text used solid "rgb(0, 0, 0)" instead of semi-transparent "rgba(0, 0, 0, 0.5)".
+    Error 3 (Line 37): document.getElementsByClassName("slides") used plural "slides" instead of the actual HTML class name "slide", returning an empty collection.
+    Error 4 (Line 43): slides[slideIndex].style.display used 1-based index without subtracting 1 (slides[slideIndex - 1]), causing an out-of-bounds TypeError on the last slide.
+    Error 5 (Line 44): setTimeout(showSlides(), 3000) invoked showSlides() immediately instead of passing the function reference setTimeout(showSlides, 3000), causing infinite recursion.
+    Error 6 (Line 49): document.getElementById("Join") used capital "J" instead of lowercase "join" (id="join" on Line 28), causing a null reference TypeError.
+    Error 7 (Line 50): Condition "if (progress <= 100)" allowed progress to reach 110% instead of stopping at 100% ("if (progress < 100)").
+    Error 8 (Line 52): document.getElementById("bar").style.width = progress; omitted the "%" unit string (should be progress + "%").
+    Error 9 (Line 56): document.querySelector("collapsible") missed the leading dot for the class selector (should be ".collapsible"), returning null.
+    Error 10 (Line 59): if (panel.style.display = "block") used a single assignment operator (=) instead of a comparison operator (===), always evaluating to truthy and preventing the panel from opening.
+    Error 11 (Line 2): Missing <meta name="viewport" content="width=device-width, initial-scale=1.0"> in <head> for responsive scaling.
+    -->
+
+    <!-- Part 2: Fixed Vertical Side Navigation -->
+    <nav class="side-nav" aria-label="Section Navigation">
+        <a href="#banner-section">Banner</a>
+        <a href="#slideshow-section">Gallery</a>
+        <a href="#progress-section">Progress</a>
+        <a href="#faq-section">FAQ</a>
+    </nav>
+
+    <!-- Main Content Wrapper (offset so side-nav never covers content) -->
+    <main class="main-content">
+
+        <!-- Banner Section with Transparent Overlay Text -->
+        <section id="banner-section" class="banner">
+            <img src="https://static.sif.org.sg/inline-images/WWD2022-BeachCleanUp-%202.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </section>
+
+        <!-- Automatic Slideshow Section -->
+        <section id="slideshow-section" class="card-section">
+            <h2>Event Highlights</h2>
+            <div class="slideshow-container">
+                <div class="slide"><img src="https://media.istockphoto.com/id/2190476176/photo/volunteers-picking-up-trash-on-a-riverbank-promoting-environmental-awareness.jpg?s=612x612&w=0&k=20&c=PYksIZTofSj7pEXj4vObAVGsJNFDg7FFf61Ic6GmLlc=" alt="Beach clean-up"></div>
+                <div class="slide"><img src="https://media.istockphoto.com/id/1479288163/photo/child-woman-and-high-five-for-plant-gardening-at-park-with-trees-in-nature-environment.jpg?s=612x612&w=0&k=20&c=wh9fiapkIhYOoMhrOrN6R13jUCjkMUkVnFdSP1nU__s=" alt="Tree planting"></div>
+                <div class="slide"><img src="https://www.unisort.co.uk/app/uploads/USW-COLLAGE-01-1-scaled.jpg" alt="Recycling booth"></div>
+            </div>
+        </section>
+
+        <!-- Volunteer Registration Progress Bar Section -->
+        <section id="progress-section" class="card-section">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar">0%</div>
+            </div>
+            <p id="status-msg" class="status-message"></p>
+            <div class="button-group">
+                <button type="button" id="join">Join as Volunteer</button>
+                <button type="button" id="reset">Reset</button>
+            </div>
+        </section>
+
+        <!-- Frequently Asked Questions (Collapsible Section) -->
+        <section id="faq-section" class="card-section">
+            <h2>Frequently Asked Questions</h2>
+
+            <button type="button" class="collapsible">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome.</p></div>
+
+            <button type="button" class="collapsible">What should volunteers bring on the event day?</button>
+            <div class="content"><p>Please bring a reusable water bottle, sun protection, and comfortable outdoor shoes. Gloves and trash bags will be provided.</p></div>
+
+            <button type="button" class="collapsible">Will merit points and certificates be provided?</button>
+            <div class="content"><p>Yes, all registered participants who complete the activity will receive UMT merit points and an e-certificate.</p></div>
+        </section>
+
+    </main>
+
+    <!-- Link to external JavaScript file -->
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>
