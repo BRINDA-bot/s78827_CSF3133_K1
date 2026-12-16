@@ -1,0 +1,187 @@
+/* ==========================================================================
+   TechZone Gadget Store - Custom Bootstrap Theme
+   ========================================================================== */
+
+/* 1. Bootstrap CSS Variables & Typography Tokens */
+:root {
+    --bs-primary: #6d28d9;
+    --bs-primary-rgb: 109, 40, 217;
+    --bs-body-font-family: "Nunito", Arial, sans-serif;
+    --tz-heading-font: "Plus Jakarta Sans", Arial, sans-serif;
+    --tz-accent: #fbbf24;
+    --tz-accent-hover: #f59e0b;
+    --tz-dark-bg: #1e1035;
+}
+
+body {
+    font-family: var(--bs-body-font-family);
+    color: #1f2937;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar-brand {
+    font-family: var(--tz-heading-font);
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* 2. Navigation Bar & Active Link Styling */
+.tz-navbar {
+    background-color: #5b21b6;
+    box-shadow: 0 2px 10px rgba(30, 16, 53, 0.2);
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    text-align: center;
+    color: #ffffff;
+}
+
+.tz-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    padding-bottom: 0.35rem;
+}
+
+.tz-navbar .nav-link:hover,
+.tz-navbar .nav-link.active {
+    color: var(--tz-accent);
+    font-weight: 700;
+    border-bottom: 2px solid var(--tz-accent);
+}
+
+.tz-cart-btn {
+    background-color: var(--tz-accent);
+    color: #111827;
+    font-weight: 700;
+    border: none;
+}
+
+.tz-cart-btn:hover,
+.tz-cart-btn:focus {
+    background-color: var(--tz-accent-hover);
+    color: #111827;
+}
+
+/* 3. Hero Header & Cover Background */
+.tz-hero {
+    background-image: linear-gradient(120deg, rgba(76, 29, 149, 0.92), rgba(109, 40, 217, 0.88));
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.tz-hero-visual {
+    background-color: rgba(24, 14, 48, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.tz-hero-img {
+    display: none;
+    max-height: 180px;
+    object-fit: cover;
+}
+
+/* Fallback clean illustration block when hero.jpg is not present */
+.tz-laptop-mock {
+    max-width: 240px;
+}
+
+.tz-screen {
+    height: 135px;
+    border: 6px solid #8b5cf6;
+    border-radius: 10px;
+    background-color: #c4b5fd;
+    position: relative;
+}
+
+.tz-dot {
+    position: absolute;
+    top: -16px;
+    right: -18px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: var(--tz-accent);
+}
+
+.tz-base {
+    height: 10px;
+    width: 112%;
+    margin-left: -6%;
+    margin-top: 6px;
+    border-radius: 999px;
+    background-color: #f9fafb;
+}
+
+/* 4. Section Headings, Product Cards & Hover Effects */
+.tz-section-heading {
+    border-bottom: 3px solid var(--tz-accent);
+}
+
+.card {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(30, 16, 53, 0.14);
+}
+
+.tz-card-thumb {
+    height: 170px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-size: cover;
+    background-position: center;
+}
+
+.tz-thumb-1 {
+    background-image: linear-gradient(135deg, #c4b5fd, #7c3aed);
+}
+
+.tz-thumb-2 {
+    background-image: linear-gradient(135deg, #fbbf24, #9333ea);
+}
+
+.tz-thumb-3 {
+    background-image: linear-gradient(135deg, #93c5fd, #1e1b4b);
+}
+
+.tz-price {
+    color: var(--bs-primary);
+}
+
+.btn-primary,
+.tz-accent-btn {
+    background-color: var(--tz-accent);
+    border-color: var(--tz-accent);
+    color: #111827;
+    font-weight: 700;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.tz-accent-btn:hover,
+.tz-accent-btn:focus {
+    background-color: var(--tz-accent-hover);
+    border-color: var(--tz-accent-hover);
+    color: #111827;
+}
+
+/* 5. Contact Band & Footer */
+.tz-contact-band {
+    background-color: #f5f3ff;
+}
+
+.tz-footer {
+    background-color: var(--tz-dark-bg);
+    color: #ffffff;
+    padding: 28px 0;
+    border-top: 4px solid var(--tz-accent);
+}
