@@ -1,0 +1,158 @@
+/* ==========================================================================
+   Pantai Permai Resort - Custom Bootstrap Theme
+   ========================================================================== */
+
+/* Theme Variables */
+:root {
+    --brand: #0E7490;
+    --brand-dark: #0B3C49;
+    --brand-sand: #FDF6E7;
+    --brand-accent: #F2B544;
+    --bs-primary: #0E7490;
+    --bs-primary-rgb: 14, 116, 144;
+    --bs-body-color: #22333B;
+    --bs-body-font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    --pp-heading-font: "Lora", Georgia, serif;
+}
+
+body {
+    color: var(--bs-body-color);
+    font-family: var(--bs-body-font-family);
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar-brand {
+    font-family: var(--pp-heading-font);
+    color: var(--brand-dark);
+}
+
+/* Navigation Bar */
+.pp-navbar {
+    background-color: var(--brand-dark);
+    box-shadow: 0 2px 10px rgba(11, 60, 73, 0.2);
+}
+
+.pp-navbar .navbar-brand {
+    color: #FFFFFF;
+}
+
+.pp-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    padding-bottom: 0.3rem;
+}
+
+.pp-navbar .nav-link:hover,
+.pp-navbar .nav-link.active {
+    color: var(--brand-accent);
+    border-bottom: 2px solid var(--brand-accent);
+}
+
+/* Branded Accent Button */
+.pp-btn-accent {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: #22333B;
+}
+
+.pp-btn-accent:hover,
+.pp-btn-accent:focus {
+    background-color: #E0A22E;
+    border-color: #E0A22E;
+    color: #22333B;
+}
+
+/* Hero Carousel */
+.pp-slide {
+    min-height: 440px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.pp-slide .container {
+    min-height: 440px;
+}
+
+.pp-slide-1 {
+    background-image: linear-gradient(rgba(11, 60, 73, 0.68), rgba(14, 116, 144, 0.68));
+}
+
+.pp-slide-2 {
+    background-image: linear-gradient(rgba(11, 60, 73, 0.72), rgba(14, 116, 144, 0.65));
+}
+
+.pp-slide-3 {
+    background-image: linear-gradient(rgba(11, 60, 73, 0.7), rgba(14, 116, 144, 0.7));
+}
+
+.pp-hero-content h1,
+.pp-hero-content h2 {
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* Section Headings & Sand Band */
+.pp-heading-underline {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 0.5rem;
+}
+
+.pp-heading-underline::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 3px;
+    margin-top: 0.4rem;
+    background-color: var(--brand-accent);
+}
+
+.pp-heading-center::after {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.pp-about-artwork {
+    background-color: #E3F2F6;
+}
+
+.pp-sand-section {
+    background-color: var(--brand-sand);
+}
+
+/* Room Cards */
+.pp-room-art {
+    height: 170px;
+    background-size: cover;
+    background-position: center;
+}
+
+.pp-room-1 {
+    background-image: linear-gradient(135deg, #99D5C9, #0E7490);
+}
+
+.pp-room-2 {
+    background-image: linear-gradient(135deg, #F2B544, #0E7490);
+}
+
+.pp-room-3 {
+    background-image: linear-gradient(135deg, #BAE6FD, #0B3C49);
+}
+
+.pp-featured-card {
+    border: 2px solid var(--brand);
+}
+
+.pp-badge-popular {
+    background-color: var(--brand-accent);
+    color: #22333B;
+}
+
+/* Footer */
+.pp-footer {
+    background-color: var(--brand-dark);
+}
+
+.pp-footer h3 {
+    color: #FFFFFF;
+}
